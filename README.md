@@ -2,14 +2,14 @@
 
 Starter template for the **Basic** tier of the [Entrepreneurs Oasis MENA](https://entrepreneursoasis.me) MicroSaaS platform.
 
-Auto-deployed by EO on first provision. Ships as a Next.js 14 (standalone) Docker container with EO branding, HTTPS via Let's Encrypt, and Traefik reverse-proxy routing.
+Auto-deployed by EO on first provision. Ships as a Next.js 15 (standalone) Docker container with EO branding, HTTPS via Let's Encrypt, and Traefik reverse-proxy routing.
 
 ## What's in here
 
 - `src/app/page.tsx` — the landing page students see on first deploy
 - `Dockerfile` — multi-stage build (deps → builder → runner)
 - `next.config.mjs` — `output: standalone` for slim production image
-- `package.json` — Next 14, React 18, no extra deps
+- `package.json` — Next 15, React 18, no extra deps
 
 ## Local dev
 
